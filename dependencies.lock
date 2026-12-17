@@ -1,0 +1,62 @@
+dependencies:
+  espressif/cjson:
+    component_hash: e788323270d90738662d66fffa910bfe1fba019bba087f01557e70c40485b469
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.7.19~2
+  espressif/esp_websocket_client:
+    component_hash: 5a1afd42ebf82269a50245fcc163c69e1b71b3c9d920836d8ddcc47cbadac398
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.9.0
+  espressif/mdns:
+    component_hash: b45092fd24df8389889e42e2c23aa9490bd4edf763cf912f3db8a4047733da4d
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.16.0
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+  sinricpro/esp-idf:
+    component_hash: 7c9ae838d514967f82eccc0fdc28284086226dba6ade537ad0f6bb402b0299fe
+    dependencies:
+    - name: espressif/cjson
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: espressif/esp_websocket_client
+      registry_url: https://components.espressif.com
+      require: private
+      version: ^1.2.0
+    - name: espressif/mdns
+      registry_url: https://components.espressif.com
+      require: private
+      version: ^1.8.0
+    - name: idf
+      require: private
+      version: '>=4.4'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.3.0
+direct_dependencies:
+- sinricpro/esp-idf
+manifest_hash: 306fb480657d9d49f12bdaccd15a5619ba962574ef4abaaf8f8d0f1168b138f9
+target: esp32
+version: 3.0.0

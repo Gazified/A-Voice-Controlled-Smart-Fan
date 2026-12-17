@@ -1,0 +1,23 @@
+menu "Smart Fan Configuration"
+
+config FAN_WIFI_SSID
+    string "Wi-Fi SSID"
+    default ""
+
+config FAN_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+
+config FAN_SINRIC_DEVICE_ID
+    string "Sinric Pro Device ID"
+    default ""
+
+config FAN_SINRIC_APP_KEY
+    string "Sinric Pro App Key"
+    default ""
+
+config FAN_SINRIC_APP_SECRET
+    string "Sinric Pro App Secret"
+    default ""
+
+endmenu
