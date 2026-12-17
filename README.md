@@ -1,10 +1,23 @@
 # Laboratory 3: A Voice-Controlled Smart Fan
 
+**Mindanao State University – Iligan Institute of Technology**<br>
+College of Computer Studies · Department of Computer Applications<br>
+BCA152 Microcontrollers · Section B186 · December 12, 2026<br>
+Instructor: Asst. Prof. Paul Rodolf P. Castor, M.Sc.
+
 ## Project Overview
 
 This project uses an ESP32 to control a fan with four physical buttons and a 5 V relay module. Three relay channels select the fan's low, medium, and high speed settings; a fourth button turns the fan off. Sinric Pro connects the ESP32 to its mobile app and Amazon Alexa over Wi-Fi. AWS services are not used directly by this implementation.
 
 The project is based on the voice-controlled smart fan activity and adapts its cloud control to Sinric Pro.
+
+## Team
+
+| Member | Role | Main responsibilities |
+| --- | --- | --- |
+| Rabbah Alawi | Project Lead / Firmware Developer | ESP-IDF project setup, FreeRTOS application structure, Sinric Pro integration, and firmware coordination |
+| Gazawe Casim | Hardware and Testing Engineer | ESP32, button, and relay wiring; hardware checks; test execution and monitor-log recording |
+| Abdul Haq Suba | Documentation and Quality Assurance | README and laboratory-report preparation, test evidence organization, and results review |
 
 ## Features
 
