@@ -48,7 +48,7 @@ flowchart LR
     Alexa[Amazon Alexa] --> Sinric[Sinric Pro]
     App[Sinric Pro mobile app] --> Sinric
     Sinric <-->|Wi-Fi| ESP32
-    ESP32 -->|GPIO 32, 33, 25| Relays[Three relay channels]
+    ESP32 -->|GPIO 27, 26, 32| Relays[Three relay channels]
     Relays --> Fan[Fan speed selection]
 ```
 
@@ -91,10 +91,9 @@ No Wokwi circuit or simulation configuration is currently included.
 | GPIO 18 | LOW button | Active-low input with internal pull-up |
 | GPIO 5 | MEDIUM button | Active-low input with internal pull-up |
 | GPIO 17 | HIGH button | Active-low input with internal pull-up |
-| GPIO 32 | Relay module IN1 | LOW speed relay output |
-| GPIO 33 | Relay module IN2 | MEDIUM speed relay output |
-| GPIO 25 | Relay module IN3 | HIGH speed relay output |
-| GPIO 27 | Not connected | Unused |
+| GPIO 27 | Relay module IN1 | LOW speed relay output |
+| GPIO 26 | Relay module IN2 | MEDIUM speed relay output |
+| GPIO 32 | Relay module IN3 | HIGH speed relay output |
 
 The button inputs are expected to be pulled to GND when pressed. Do not connect 5 V to an ESP32 GPIO. GPIO 5 is a boot-strapping pin on common ESP32 boards; avoid holding its button during reset or power-up.
 
@@ -233,7 +232,7 @@ cd C:\esp\smart_fan\fan
 idf.py -p COM7 flash monitor
 ```
 
-Change `COM7` if Windows assigns a different port. Test results are not claimed until the Unity tests have been run on the board.
+Change `COM7` if Windows assigns a different port. Verified on the ESP32 on 2026-12-19: `3 Tests 0 Failures 0 Ignored`, covering percentage boundary snapping and range/preset mappings. These Unity tests verify mapping logic only; they do not verify physical relay operation or end-to-end app/Alexa control.
 
 ## Static Code Analysis
 

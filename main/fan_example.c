@@ -21,9 +21,9 @@
 #include "sinricpro_fan.h"
 #include "fan_control.h"
 
-#define RELAY_LOW_GPIO          GPIO_NUM_32
-#define RELAY_MEDIUM_GPIO       GPIO_NUM_33
-#define RELAY_HIGH_GPIO         GPIO_NUM_25
+#define RELAY_LOW_GPIO          GPIO_NUM_27
+#define RELAY_MEDIUM_GPIO       GPIO_NUM_26
+#define RELAY_HIGH_GPIO         GPIO_NUM_32
 #define RELAY_ACTIVE_LEVEL      0
 #define RELAY_INACTIVE_LEVEL    1
 
@@ -116,7 +116,7 @@ static void relay_init(void)
     };
     ESP_ERROR_CHECK(gpio_config(&relay_conf));
 
-    ESP_LOGI(TAG, "Relay outputs initialized (GPIO 32, 33, 25)");
+    ESP_LOGI(TAG, "Relay outputs initialized (GPIO 27, 26, 32)");
 }
 
 static void button_init(void)

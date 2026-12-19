@@ -12,6 +12,7 @@ TEST_CASE("percentage requests snap to fan presets at each boundary", "[fan_cont
     TEST_ASSERT_EQUAL_INT(FAN_SPEED_MEDIUM, fan_control_snap_speed(82));
     TEST_ASSERT_EQUAL_INT(FAN_SPEED_HIGH, fan_control_snap_speed(83));
     TEST_ASSERT_EQUAL_INT(FAN_SPEED_HIGH, fan_control_snap_speed(101));
+}
 
 
 TEST_CASE("range levels map to off and the three fan presets", "[fan_control]")
